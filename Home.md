@@ -23,8 +23,8 @@
 `sudo apt install mariadb-server`<br>
 `sudo mysql_secure_installation`<br>
 `npm -v`<br>
-`mkdir /var/www
-`cd /var/www
+`mkdir /var/www <br>
+`cd /var/www <br>
 `git clone https://github.com/soom`<br>
 `cd Reliactyl`<br>
 `cp settings-template.yml settings.yml` <br>
