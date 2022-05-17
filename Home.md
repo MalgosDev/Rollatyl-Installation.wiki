@@ -23,10 +23,10 @@
 `sudo apt install mariadb-server`<br>
 `sudo mysql_secure_installation`<br>
 `npm -v`<br>
-`mkdir /var/www <br>
-`cd /var/www <br>
+`mkdir /var/www` <br>
+`cd /var/www` <br>
 `git clone https://github.com/soom`<br>
-`cd Reliactyl`<br>
+`cd Rollactyl`<br>
 `cp settings-template.yml settings.yml` <br>
 `sudo nano settings.yml` and type all require settings<br>
 `sudo npm install`<br>
